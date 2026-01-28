@@ -1,4 +1,13 @@
 
+export type ActionType = 'whatsapp' | 'sms' | 'call';
+
+export interface ActionLog {
+  id: string;
+  type: ActionType;
+  timestamp: number;
+  notes?: string;
+}
+
 export interface Contact {
   id: string;
   name: string;
@@ -6,6 +15,7 @@ export interface Contact {
   customFields: Record<string, string>;
   status: 'pending' | 'sent' | 'failed';
   lastSentAt?: number;
+  logs?: ActionLog[];
 }
 
 export interface Campaign {

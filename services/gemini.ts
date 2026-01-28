@@ -13,6 +13,7 @@ export async function parseFileContent(content: string, fileName: string): Promi
     
     Ensure phone numbers are in international format without spaces or symbols (e.g., 1234567890). 
     If names are missing, use "Customer" as a placeholder. 
+    Look for City and Area information if available in the text.
     Also extract any additional fields that might be useful for templating.`,
     config: {
       responseMimeType: "application/json",
@@ -27,6 +28,7 @@ export async function parseFileContent(content: string, fileName: string): Promi
               type: Type.OBJECT,
               properties: {
                 city: { type: Type.STRING },
+                area: { type: Type.STRING },
                 company: { type: Type.STRING },
                 orderId: { type: Type.STRING }
               }

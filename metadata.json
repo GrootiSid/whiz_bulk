@@ -1,0 +1,5 @@
+{
+  "name": "WhizBulk - WhatsApp Campaign Manager",
+  "description": "A powerful tool to parse contacts from CSV or text and run automated-assisted WhatsApp messaging campaigns with template support.",
+  "requestFramePermissions": []
+}
